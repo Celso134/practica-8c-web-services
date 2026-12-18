@@ -1,0 +1,32 @@
+Python 3.6.9 Linux / Tk 8.6
+
+Cliente de escritorio
+Pagar: HTTP 200; booleano=true → TRANSACCIÓN EXITOSA
+Comprar: HTTP 200; booleano=true → COMPRA EXITOSA
+Pagar: HTTP 200; booleano=false → FALLÓ LA TRANSACCIÓN
+Comprar: HTTP 200; booleano=false → FALLÓ LA COMPRA
+
+verificar.py
+Pagar: true → TRANSACCIÓN EXITOSA
+Comprar: true → COMPRA EXITOSA
+Pagar: false → FALLÓ LA TRANSACCIÓN
+Comprar: false → FALLÓ LA COMPRA
+VERIFICACIÓN CORRECTA: 4 de 4 casos.
+
+test_cantidad_invalida (test_integracion.Integracion) ... ok
+test_compra_inconsistente_no_descontara_existencias (test_integracion.Integracion) ... ok
+test_comprar_valores_guia_y_existencias_insuficientes (test_integracion.Integracion) ... ok
+test_compras_concurrentes_no_sobrevenden (test_integracion.Integracion) ... ok
+test_credenciales_incorrectas_no_descontaran_saldo (test_integracion.Integracion) ... ok
+test_datos_texto_del_formulario (test_integracion.Integracion) ... ok
+test_decimales_exactos (test_integracion.Integracion) ... ok
+test_importes_invalidos (test_integracion.Integracion) ... ok
+test_pagar_valores_guia_y_saldo_insuficiente (test_integracion.Integracion) ... ok
+test_protocolo_http (test_integracion.Integracion) ... ok
+test_salud_y_metodo_incorrecto (test_integracion.Integracion) ... ok
+test_solicitudes_concurrentes_no_sobregiran (test_integracion.Integracion) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 6.089s
+
+OK
